@@ -1,4 +1,4 @@
-<img width="100%" src="./github-banner.png" alt="Akua Konadu — DevSecOps & Cloud Backend Engineer">
+<img width="100%" src="/github-banner.png" alt="Akua Konadu — DevSecOps & Cloud Backend Engineer">
 
 <p align="center">
   <a href="https://httpsakuakonadu.org" target="_blank">
