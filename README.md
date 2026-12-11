@@ -19,11 +19,11 @@
 
 ### 🛡️ About Me
 
-I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud architecture, containerized environments, and rigorous release governance. I bridge the gap between backend engineering and infrastructure security—hardening Node.js services, enforcing strict tenant isolation, managing cloud secrets via Azure Key Vault, and building automated CI/CD compliance gates.
+I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud systems, containerized infrastructure, and rigorous release governance. I bridge the gap between backend architecture and infrastructure security—hardening Node.js services with zero-trust ingress, authoring declarative Infrastructure as Code (Azure Bicep), orchestrating private VNet topologies with Key Vault Private Link, and building automated CI/CD release verification gates.
 
-- 🔒 **Core Focus**: Multi-Tenant Security, Cloud Infrastructure Hardening, Automated Release Verification, Containerization.
-- ☁️ **Cloud & Systems**: Microsoft Azure (Container Apps, ACR, Key Vault, UAMI), Docker, Linux, GitHub Actions.
-- 🎯 **Engineering Principles**: Zero-trust architecture, automated compliance verifications, and fail-closed security gates.
+- 🔒 **Core Focus**: Multi-Tenant Security, Zero-Trust Ingress, Infrastructure as Code (Bicep), Database Isolation, Container Hardening.
+- ☁️ **Cloud & Systems**: Microsoft Azure (Container Apps, PostgreSQL Flexible Server, Key Vault, Private Endpoints, UAMI), Docker, Linux, GitHub Actions.
+- 🎯 **Engineering Principles**: Defense-in-depth, fail-closed security controls, automated test provenance, and zero-spend preflight validation.
 
 ---
 
@@ -32,56 +32,60 @@ I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud archi
 <table bordercolor="#23555f">
   <tr>
     <td width="50%" valign="top">
+      <h3 align="center">ONEBAR AI — Cloud Architecture & DevSecOps</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Azure-Bicep_IaC-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Docker-Container_Apps-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CI%2FCD-11_Workflows_Green-brightgreen?style=flat-square&logo=githubactions&logoColor=white"/>
+      </p>
+      <ul>
+        <li><b>Zero-Trust Ingress & Gateway Hardening</b>: Built fail-closed ingress validation enforcing timing-safe secret comparisons, trusted peer IPs, and strict HTTPS Origin/Host checks.</li>
+        <li><b>Declarative Infrastructure (Bicep)</b>: Engineered private Azure architecture featuring dedicated subnets, Private DNS Zones, and Key Vault Private Link with zero public ingress.</li>
+        <li><b>Database Separation & Durability</b>: Maintained local zero-knowledge SQLite storage with network-FS blocking while architecting schema-parity Azure PostgreSQL with composite tenant isolation and 63/63 passing tests.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center">DOCISOURCE Core Hardening & Release Governance</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Azure-Container_Apps-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Azure-Key_Vault-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
         <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Security-Audit_Pass-green?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Security-SEC--01--08_Pass-brightgreen?style=flat-square"/>
       </p>
       <ul>
         <li><b>Security Hardening (SEC-01–08)</b>: Enforced strict multi-tenant boundary checks, spoof-proof geo-telemetry, OTP verification guards, and feature-gated quota metering.</li>
         <li><b>Release Automation</b>: Designed automated SHA-256 manifest verifiers with tamper testing to ensure 100% source provenance.</li>
-        <li><b>CI/CD & Cloud Governance</b>: Built containerized test stages, resolved CRLF entrypoint bottlenecks, and bound secrets securely using Azure Managed Identities (UAMI).</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Enterprise Cloud & API Solutions</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MongoDB-Atlas_RBAC-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Jest-Unit_%26_E2E-C21325?style=flat-square&logo=jest&logoColor=white"/>
-      </p>
-      <ul>
-        <li><b>Database Security</b>: Audited MongoDB Atlas configurations to enforce least-privilege database roles and isolated network egress policies.</li>
-        <li><b>Concurrency & Idempotency</b>: Engineered transactional write locks preventing duplicate billable events across high-concurrency requests.</li>
-        <li><b>Automated Testing</b>: Implemented high-coverage Jest and standalone node test suites across 20+ suites and 260+ tests.</li>
+        <li><b>CI/CD & Cloud Governance</b>: Built containerized test stages, resolved entrypoint bottlenecks, and bound secrets securely using Azure User-Assigned Managed Identities (UAMI).</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Matrix Energy Company</h3>
+      <h3 align="center">Enterprise Cloud & API Solutions</h3>
       <p align="center">
-        <a href="https://matrixenergycompany.com/" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Site-Visit-cdf998?style=flat-square&logo=googlechrome&logoColor=black"/>
-        </a>
-        <a href="https://github.com/Adonai-Technologies/METRIX-ENERGY" target="_blank">
-          <img src="https://img.shields.io/badge/Code-Repo-23555f?style=flat-square&logo=github&logoColor=white"/>
-        </a>
+        <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-Flexible_Server-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-Atlas_RBAC-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
       </p>
-      <p>Full-featured energy company web platform built with Node.js, JavaScript, and responsive modern styling to streamline customer operations.</p>
+      <ul>
+        <li><b>Database Security & RBAC</b>: Audited MongoDB Atlas and PostgreSQL configurations to enforce least-privilege roles, composite foreign keys, and isolated network policies.</li>
+        <li><b>Concurrency & Idempotency</b>: Engineered transactional write locks preventing duplicate billable events across high-concurrency requests.</li>
+        <li><b>Automated Testing</b>: Implemented high-coverage Node test suites spanning unit, integration, and security regression matrices.</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Amanfopa Shoe Factory</h3>
+      <h3 align="center">Commercial Web Platforms</h3>
       <p align="center">
-        <a href="https://amanfopa.netlify.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Site-Visit-cdf998?style=flat-square&logo=googlechrome&logoColor=black"/>
+        <a href="https://matrixenergycompany.com/" target="_blank">
+          <img src="https://img.shields.io/badge/Matrix_Energy-Live-cdf998?style=flat-square&logo=googlechrome&logoColor=black"/>
         </a>
-        <a href="https://github.com/Adonai-Technologies/Amafopa-busines-website" target="_blank">
-          <img src="https://img.shields.io/badge/Code-Repo-23555f?style=flat-square&logo=github&logoColor=white"/>
+        <a href="https://amanfopa.netlify.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Amanfopa_Factory-Live-cdf998?style=flat-square&logo=googlechrome&logoColor=black"/>
         </a>
       </p>
-      <p>Interactive commercial factory locator and catalog application designed to increase factory accessibility and direct orders.</p>
+      <ul>
+        <li><b>Matrix Energy Company</b>: Full-featured energy web platform built with Node.js and modern responsive styling to streamline customer operations.</li>
+        <li><b>Amanfopa Shoe Factory</b>: Interactive commercial factory locator and catalog application designed to increase factory accessibility and direct orders.</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -91,8 +95,9 @@ I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud archi
 ### 🛠️ Skills & Technologies
 
 <p align="center">
-  <b>Cloud & Infrastructure</b><br/>
+  <b>Cloud & Infrastructure as Code (IaC)</b><br/>
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_Bicep-0078D4?style=for-the-badge&logo=arm&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
@@ -100,12 +105,13 @@ I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud archi
 </p>
 
 <p align="center">
-  <b>Backend & Database Security</b><br/>
+  <b>Backend, Cryptography & Databases</b><br/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AES--256--GCM_&_HMAC-000000?style=for-the-badge&logo=lock&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white"/>
 </p>
 
 <p align="center">
