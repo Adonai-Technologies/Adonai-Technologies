@@ -1,7 +1,7 @@
 <img width="100%" src="images/github-banner.png" alt="Akua Konadu — DevSecOps & Cloud Backend Engineer">
 
 <p align="center">
-  <a href="https://adonai-technologies.github.io/my-responsive-portfolio-website/#home" target="_blank">
+  <a href="https://akuakonadu.org" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-23555f?style=for-the-badge&logo=react&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/akua-konadu-adonai-technologies/" target="_blank">
@@ -140,7 +140,7 @@ I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud syste
   <a href="https://twitter.com/EuniceOsei18" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=plastic&logo=twitter&logoColor=white" height="28"/>
   </a>
-  <a href="https://adonai-technologies.github.io/my-responsive-portfolio-website/#home" target="_blank">
+  <a href="https://akuakonadu.org" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-23555f?style=plastic&logo=react&logoColor=white" height="28"/>
   </a>
 </p>
