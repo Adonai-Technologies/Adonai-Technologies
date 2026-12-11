@@ -1,4 +1,4 @@
-<img width="100%" height="200px" src="./github-banner.png" alt="Akua Konadu Banner">
+<img width="100%" src="https://raw.githubusercontent.com/Adonai-Technologies/Adonai-Technologies/main/github-banner.png" alt="Akua Konadu — DevSecOps & Cloud Backend Engineer">
 
 <p align="center">
   <a href="https://adonai-technologies.github.io/my-responsive-portfolio-website/#home" target="_blank">
