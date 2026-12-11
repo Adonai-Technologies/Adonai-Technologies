@@ -1,4 +1,4 @@
-<img width="100%" height="200px" src="https://github.com/Adonai-Technologies/Adonai-Technologies/assets/130577072/e818b61b-1a44-4d1e-9be3-440f06248efb" alt="Akua Konadu Banner">
+<!-- <img width="100%" height="200px" src="https://github.com/Adonai-Technologies/Adonai-Technologies/assets/130577072/e818b61b-1a44-4d1e-9be3-440f06248efb" alt="Akua Konadu Banner"> -->
 
 <p align="center">
   <a href="https://adonai-technologies.github.io/my-responsive-portfolio-website/#home" target="_blank">
@@ -6,6 +6,9 @@
   </a>
   <a href="https://www.linkedin.com/in/akua-konadu-adonai-technologies/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://wa.me/233549652969" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
   <a href="https://docs.google.com/document/d/1M14YCK5w-CWyHOLqPPyFJDBDQm0kFn8g1Zp32MeMl4Y/edit" target="_blank">
     <img src="https://img.shields.io/badge/Resume-23555f?style=for-the-badge&logo=googledocs&logoColor=white" />
@@ -128,6 +131,9 @@ I am a **DevSecOps & Cloud Backend Engineer** specializing in secure cloud syste
 ### 📬 Connect With Me
 
 <p align="center">
+  <a href="https://wa.me/233549652969" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B233_54_965_2969-25D366?style=plastic&logo=whatsapp&logoColor=white" height="28"/>
+  </a>
   <a href="https://www.linkedin.com/in/akua-konadu-adonai-technologies/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white" height="28"/>
   </a>
