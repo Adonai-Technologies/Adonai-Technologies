@@ -1,7 +1,7 @@
-<img width="100%" src="/github-banner.png" alt="Akua Konadu — DevSecOps & Cloud Backend Engineer">
+<img width="100%" height="200px" src="./github-banner.png" alt="Akua Konadu Banner">
 
 <p align="center">
-  <a href="https://httpsakuakonadu.org" target="_blank">
+  <a href="https://adonai-technologies.github.io/my-responsive-portfolio-website/#home" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-23555f?style=for-the-badge&logo=react&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/akua-konadu-adonai-technologies/" target="_blank">
@@ -10,7 +10,7 @@
   <a href="https://wa.me/233549652969" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
-  <a href="https://docs.google.com/document/d/1kf2Cjnc6zXk760WUyLO2nEvTfOfHmcJTvv2CFKQQE-s/edit?usp=sharing" target="_blank">
+  <a href="https://docs.google.com/document/d/1M14YCK5w-CWyHOLqPPyFJDBDQm0kFn8g1Zp32MeMl4Y/edit" target="_blank">
     <img src="https://img.shields.io/badge/Resume-23555f?style=for-the-badge&logo=googledocs&logoColor=white" />
   </a>
   <a href="https://twitter.com/EuniceOsei18" target="_blank">
